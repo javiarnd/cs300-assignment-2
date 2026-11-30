@@ -434,8 +434,8 @@ footer {
 
 @media (min-width: 1100px) {
     main {
-        width: 100%;
-        margin: 0 6rem;
+        max-width: 1200px;
+        margin: 0 2rem;
         padding: 2.5rem 4rem 6rem 4rem;
     }
 
